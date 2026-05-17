@@ -1,0 +1,8 @@
+{
+  "name": "Neon Guess",
+  "description": "A high-stakes, AI-powered number guessing game with survival modes, real-time multiplayer, and a premium neon aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
